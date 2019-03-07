@@ -14,6 +14,12 @@ windows版在安装VS code之后，打开终端是cmd或者powershell，个人�
 * 填写 *proxy*
 * 勾选掉 *Proxy Strict SSL*
 
+### 代码保存时自动格式化
+```
+"editor.formatOnSave": true,
+"files.autoSave": "onFocusChange"
+```
+
 ## 插件
 ### 快捷拷贝相对路径
 * 安装插件*Copy Relative Path*
