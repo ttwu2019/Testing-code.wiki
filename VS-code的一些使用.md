@@ -49,3 +49,9 @@ Ctrl+S可自动实现fix eslint
 * ```export PS1="$ "```
 
 
+***
+
+参考：
+[使用VScode进行python编程](http://developer.51cto.com/art/201809/582991.htm#topx)
+
+
