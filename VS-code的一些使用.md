@@ -3,7 +3,7 @@
 windows版在安装VS code之后，打开终端是cmd或者powershell，个人觉得bash shell更好用。
 >GUI
 * 文件->首选项->设置->功能->终端
-* 修改 终端在 Windows 上使用的 Shell 的路径。本人用的是Git的bash。*C:\Program Files\Git\bin\bash.exe*
+* 修改 终端在 Windows 上使用的 Shell 的路径。本人用的是Git的bash。```C:\Program Files\Git\bin\bash.exe```
 >setting.json
 * 文件->首选项->设置->右上角 打开设置(json)
 * ```"terminal.integrated.shell.windows": "C:\\Program Files\\Git\\bin\\bash.exe"```
