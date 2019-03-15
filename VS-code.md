@@ -20,6 +20,9 @@ windows版在安装VS code之后，打开终端是cmd或者powershell，bash she
 "files.autoSave": "onFocusChange"
 ```
 
+### 不同语言
+* python安装插件，可有代码提示之类
+
 ## 插件
 ### 快捷拷贝相对路径
 * 安装插件*Copy Relative Path*
