@@ -21,7 +21,7 @@ windows版在安装VS code之后，打开终端是cmd或者powershell，bash she
 ```
 
 ### 不同语言
-* python安装插件，可有代码提示之类。参考:(python)[https://www.cnblogs.com/bloglkl/p/5797805.html]
+* python安装插件，可有代码提示之类。参考:[python](https://www.cnblogs.com/bloglkl/p/5797805.html)
 
 ## 插件
 ### 快捷拷贝相对路径
