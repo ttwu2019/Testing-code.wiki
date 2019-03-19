@@ -16,8 +16,8 @@ windows版在安装VS code之后，打开终端是cmd或者powershell，bash she
 
 ### 代码保存时自动格式化
 ```
-"editor.formatOnSave": true,
 "files.autoSave": "onFocusChange"
+"editor.formatOnSave": true,
 ```
 
 ### 不同语言
