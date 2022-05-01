@@ -9,6 +9,30 @@ windows版在安装VS code之后，打开终端是cmd或者powershell，bash she
 * ```"terminal.integrated.shell.windows": "C:\\Program Files\\Git\\bin\\bash.exe"```
 * 参考：[setting](https://code.visualstudio.com/docs/editor/integrated-terminal#_windows)
 
+新版VSCode
+>
+```
+ "terminal.integrated.profiles.windows": {
+        "PowerShell": {
+            "source": "PowerShell",
+            "icon": "terminal-powershell"
+        },
+        "Command Prompt": {
+            "path": [
+                "${env:windir}\\Sysnative\\cmd.exe",
+                "${env:windir}\\System32\\cmd.exe"
+            ],
+            "args": [],
+            "icon": "terminal-cmd"
+        },
+        "Git-Bash": {
+            "path":"D:\\Program Files\\Git\\bin\\bash.exe",
+            "args": []
+        }
+    },
+    "terminal.integrated.defaultProfile.windows":"Git-Bash"
+```
+
 ### 代理设置
 * 文件->首选项->设置->应用程序->代理服务器
 * 填写 *proxy*
