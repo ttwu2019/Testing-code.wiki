@@ -9,7 +9,7 @@ windows版在安装VS code之后，打开终端是cmd或者powershell，bash she
 * ```"terminal.integrated.shell.windows": "C:\\Program Files\\Git\\bin\\bash.exe"```
 * 参考：[setting](https://code.visualstudio.com/docs/editor/integrated-terminal#_windows)
 
-新版VSCode
+###新版VSCode（V1.66）※2022/5/1
 >
 ```
  "terminal.integrated.profiles.windows": {
